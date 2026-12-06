@@ -5,7 +5,7 @@
  4.  Schedule		        - mouvnesh  
  5.  BMI Calculator		    - sudharshan
  6.  Login / Register	    - hariprasath g
- 7.  Dashboard		        - aswin
+ 7.  Dashboard		        - aswin r
  8.  About / Contact + Admin- kapalan
 
 # FitZone — Full-Stack Gym & Fitness Web Application
