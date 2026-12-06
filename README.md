@@ -29,21 +29,6 @@ A modern, energetic, full-stack gym and fitness platform built with **React (Vit
 
 ---
 
-## Team Roles & Responsibilities
-
-| # | Role | Responsibilities |
-|---|------|------------------|
-| 1 | **Project Lead / Scrum Master** | Plans tasks and deadlines, runs daily stand-ups, manages GitHub repository and merges, prepares final presentation |
-| 2 | **UI/UX Designer** | Wireframes, user flow, color palette, typography, Figma mockups for all pages, design consistency |
-| 3 | **Frontend Dev 1 (Public pages)** | React setup, Navbar, Footer, Home, Plans, Trainers pages, responsive layout |
-| 4 | **Frontend Dev 2 (App pages)** | Schedule page, BMI Calculator UI, Login/Register forms, Dashboard UI, `ProtectedRoute`, Axios API integration |
-| 5 | **Animation Developer (GSAP)** | Hero timeline, page transitions, ScrollTrigger effects, BMI gauge animation, dashboard counters, `prefers-reduced-motion` support |
-| 6 | **Backend Dev 1 (Auth and users)** | Django setup, user model, JWT login/register, profile API, permissions, CORS, Django admin |
-| 7 | **Backend Dev 2 (Features and DB)** | Models and APIs for plans, trainers, schedule, bookings, BMI records, SQLite seed data |
-| 8 | **QA / Tester and Documentation** | Test cases, bug reports, API testing with Postman, cross-browser and mobile testing, README, ER diagram, user manual, screenshots |
-
----
-
 ## Tech Stack
 
 - **Frontend:** React (Vite), React Router, Axios, GSAP + ScrollTrigger, CSS / Tailwind CSS
