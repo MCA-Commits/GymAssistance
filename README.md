@@ -4,7 +4,7 @@
  3.  Trainers		        - dharshana
  4.  Schedule		        - mouvnesh  
  5.  BMI Calculator		    - sudharshan
- 6.  Login / Register	    - hariprasath 
+ 6.  Login / Register	    - hariprasath g
  7.  Dashboard		        - aswin
  8.  About / Contact + Admin- kapalan
 
