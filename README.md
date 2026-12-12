@@ -1,4 +1,12 @@
-# FitZone — Full-Stack Gym & Fitness Platform
+# Team members
+ 1.  Home			        - sangamithra
+ 2.  Plans			        - dharshana b
+ 3.  Trainers		        - dharshana
+ 4.  Schedule		        - mouvnesh  
+ 5.  BMI Calculator		    - sudharshan
+ 6.  Login / Register	    - hariprasath g
+ 7.  Dashboard		        - aswin r
+ 8.  About / Contact + Admin- kapalan
 
 FitZone is a modern, full-stack gym and fitness web application built with **React (Vite)**, **GSAP + ScrollTrigger**, **Django + Django REST Framework**, **JWT Authentication**, and **SQLite**.
 
@@ -19,60 +27,7 @@ FitZone is a modern, full-stack gym and fitness web application built with **Rea
 
 ---
 
-## Project Structure
-
-```text
-kill/
-├── README.md
-├── backend/
-│   ├── manage.py
-│   ├── requirements.txt
-│   ├── fitzone_project/
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   ├── wsgi.py
-│   │   └── asgi.py
-│   └── core/
-│       ├── admin.py
-│       ├── apps.py
-│       ├── models.py
-│       ├── serializers.py
-│       ├── urls.py
-│       ├── views.py
-│       └── management/commands/seed_fitzone.py
-└── frontend/
-    ├── index.html
-    ├── package.json
-    ├── vite.config.js
-    └── src/
-        ├── App.jsx
-        ├── main.jsx
-        ├── index.css
-        ├── api/axiosClient.js
-        ├── context/AuthContext.jsx
-        ├── utils/gsapConfig.js
-        ├── components/
-        │   ├── BMIChart.jsx
-        │   ├── BMIForm.jsx
-        │   ├── Footer.jsx
-        │   ├── Navbar.jsx
-        │   ├── PlanCard.jsx
-        │   ├── ProtectedRoute.jsx
-        │   ├── ScheduleTable.jsx
-        │   └── TrainerCard.jsx
-        └── pages/
-            ├── Auth.jsx
-            ├── BMICalculator.jsx
-            ├── Dashboard.jsx
-            ├── Home.jsx
-            ├── Plans.jsx
-            ├── Schedule.jsx
-            └── Trainers.jsx
-```
-
----
-
-## Step-by-Step Setup Instructions
+## Tech Stack
 
 ### 1. Backend Setup (Django + DRF + SQLite)
 
