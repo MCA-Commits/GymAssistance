@@ -1,13 +1,3 @@
-# Team members
- 1.  Home			        - sangamithra
- 2.  Plans			        - dharshana b
- 3.  Trainers		        - dharshana
- 4.  Schedule		        - mouvnesh  
- 5.  BMI Calculator		    - sudharshan
- 6.  Login / Register	    - hariprasath g
- 7.  Dashboard		        - aswin r
- 8.  About / Contact + Admin- kapalan
-
 FitZone is a modern, full-stack gym and fitness web application built with **React (Vite)**, **GSAP + ScrollTrigger**, **Django + Django REST Framework**, **JWT Authentication**, and **SQLite**.
 
 ---
